@@ -2,6 +2,8 @@
 
 **데이터와 AI로 과학기술정책을 연구합니다.** 연구에 쓰는 도구와 데이터를 공개합니다.
 
+**연구 사례**　[사업 10개 성과 검산 · 강소특구 효과 분석 · 논문과 과제 추적](https://korea-cabinet-stp.parkjui92.workers.dev/research/)
+
 **바로 쓰기**　[예산표 비교](https://parkjui92.github.io/won-diff/) · [국무회의 검색](https://korea-cabinet-stp.parkjui92.workers.dev/)<br>
 **30초 영상**　[보고서](https://github.com/parkjui92/policy-research-kit#30초-소개) · [교정](https://github.com/parkjui92/paper-proofread#30초-소개) · [비식별화](https://github.com/parkjui92/deident#30초-소개)
 
