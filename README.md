@@ -1,33 +1,23 @@
-<p>
-<picture>
-  <source media="(max-width: 760px)" srcset="assets/profile-compact.png">
-  <img width="100%" src="assets/profile.png" alt="박주이 Jui Park · 한양대학교 과학기술정책연구소 · 정책한걸음">
-</picture>
-</p>
+<p><picture><source media="(max-width: 980px)" srcset="assets/identity-compact.png"><img width="100%" src="assets/identity.png" alt="박주이 Jui Park · 한양대학교 과학기술정책연구소 · 정책한걸음"></picture></p>
 
-**데이터와 AI로 과학기술정책을 연구합니다.** Claude Code와 Codex에서 쓰는 연구 도구, 분석 코드와 데이터를 공개합니다.
+**데이터와 AI로 과학기술정책을 연구합니다.** 연구에 쓰는 도구와 데이터를 공개합니다.
 
-[멀티에이전트 하네스](#멀티에이전트-하네스)　 [에이전트 스킬](#에이전트-스킬)　 [도구](#도구)　 [데이터](#데이터)
+**바로 쓰기**　[예산표 비교](https://parkjui92.github.io/won-diff/) · [국무회의 검색](https://korea-cabinet-stp.parkjui92.workers.dev/)<br>
+**30초 영상**　[보고서](https://github.com/parkjui92/policy-research-kit#30초-소개) · [교정](https://github.com/parkjui92/paper-proofread#30초-소개) · [비식별화](https://github.com/parkjui92/deident#30초-소개)
 
-<p>
-<picture>
-  <source media="(max-width: 760px)" srcset="assets/workflow-compact.png">
-  <img width="100%" src="assets/workflow.png" alt="연구 단계별 도구. 자료 찾기에서 설계와 분석, 집필, 검증과 교정을 거쳐 편집과 공유까지. 각 도구의 링크는 아래 목록에 있습니다.">
-</picture>
-</p>
+<p><a href="https://github.com/parkjui92/prism-db" title="자료 찾기 · prism-db"><picture><source media="(max-width: 980px)" srcset="assets/stage0-compact.png"><img width="20%" src="assets/stage0.png" alt="연구 단계별 도구 · 자료 찾기 · prism-db · deep-research-kit"></picture></a><a href="https://github.com/parkjui92/policy-did" title="설계·분석 · policy-did"><picture><source media="(max-width: 980px)" srcset="assets/stage1-compact.png"><img width="20%" src="assets/stage1.png" alt="설계·분석 · policy-did · rnd-program-logic"></picture></a><a href="https://github.com/parkjui92/policy-research-kit" title="집필 · policy-research-kit"><picture><source media="(max-width: 980px)" srcset="assets/stage2-compact.png"><img width="20%" src="assets/stage2.png" alt="집필 · policy-research-kit · socsci-paper-kit"></picture></a><a href="https://github.com/parkjui92/fact-verify" title="검증·교정 · fact-verify"><picture><source media="(max-width: 980px)" srcset="assets/stage3-compact.png"><img width="20%" src="assets/stage3.png" alt="검증·교정 · fact-verify · paper-proofread"></picture></a><a href="https://github.com/parkjui92/lecture-deck-kit" title="편집·공유 · lecture-deck-kit"><picture><source media="(max-width: 980px)" srcset="assets/stage4-compact.png"><img width="20%" src="assets/stage4.png" alt="편집·공유 · lecture-deck-kit · doc-figure"></picture></a></p>
 
-**30초 미리보기**　[정책보고서 작성](https://github.com/parkjui92/policy-research-kit#30초-소개) · [한국어 교정](https://github.com/parkjui92/paper-proofread#30초-소개) · [문서 비식별화](https://github.com/parkjui92/deident#30초-소개)<br>
-**웹에서 바로 쓰기**　[예산표 비교](https://parkjui92.github.io/won-diff/) · [국무회의 안건 검색](https://korea-cabinet-stp.parkjui92.workers.dev/)
+[멀티에이전트 하네스](#멀티에이전트-하네스) · [에이전트 스킬](#에이전트-스킬) · [도구](#도구) · [데이터](#데이터)
 
 ## 멀티에이전트 하네스
 
-조사·집필·검토를 나눠 진행하고, 보고서의 주장과 근거를 대조합니다.
+조사·집필·검토를 나눠 맡는 Claude Code 플러그인입니다. 기술영향평가는 Codex에서도 쓸 수 있습니다.
 
-| 작업 | 플러그인 | 지원 환경 |
-|---|---|---|
-| 정책연구보고서와 브리프 | [policy-research-kit](https://github.com/parkjui92/policy-research-kit) | Claude Code |
-| 사회과학 논문과 심사 답변서 | [socsci-paper-kit](https://github.com/parkjui92/socsci-paper-kit) | Claude Code |
-| 기술영향평가와 정책 대안 비교 | [ta-kit](https://github.com/parkjui92/ta-kit) | Claude Code · Codex |
+| 작업 | 플러그인 |
+|---|---|
+| 정책연구보고서와 브리프 | [policy-research-kit](https://github.com/parkjui92/policy-research-kit) |
+| 사회과학 논문과 심사 답변서 | [socsci-paper-kit](https://github.com/parkjui92/socsci-paper-kit) |
+| 기술영향평가와 정책 대안 비교 | [ta-kit](https://github.com/parkjui92/ta-kit) |
 
 ## 에이전트 스킬
 
