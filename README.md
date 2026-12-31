@@ -23,7 +23,7 @@
 | 사회과학 논문과 심사 답변서 | [socsci-paper-kit](https://github.com/parkjui92/socsci-paper-kit) |
 | 기술영향평가와 정책 대안 비교 | [technology-assessment](https://github.com/parkjui92/technology-assessment) |
 | 예산안·결산 검산과 누락 쟁점 검토 | [budget-review-open](https://github.com/parkjui92/budget-review-open) |
-| 정책연구 제안서 작성 | **비공개** · [이메일로 사용 요청](mailto:parkjui92@gmail.com?subject=%EC%A0%9C%EC%95%88%EC%84%9C%20%EC%9E%91%EC%84%B1%20%ED%95%98%EB%84%A4%EC%8A%A4%20%EC%82%AC%EC%9A%A9%20%EC%9A%94%EC%B2%AD) |
+| 연구개발계획서(제안서) 작성 | **비공개** · [이메일로 사용 요청](mailto:parkjui92@gmail.com?subject=%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%EA%B3%84%ED%9A%8D%EC%84%9C%28%EC%A0%9C%EC%95%88%EC%84%9C%29%20%EC%9E%91%EC%84%B1%20%ED%95%98%EB%84%A4%EC%8A%A4%20%EC%82%AC%EC%9A%A9%20%EC%9A%94%EC%B2%AD) |
 
 ## 에이전트 스킬
 

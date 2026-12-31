@@ -24,7 +24,7 @@ These Claude Code plugins divide research, drafting and review among agents. The
 | Draft social science papers and respond to peer reviewers | [socsci-paper-kit](https://github.com/parkjui92/socsci-paper-kit) |
 | Assess the impacts of a technology and compare policy options | [technology-assessment](https://github.com/parkjui92/technology-assessment) |
 | Check budget proposals and final accounts for arithmetic errors and overlooked issues | [budget-review-open](https://github.com/parkjui92/budget-review-open) |
-| Write policy research proposals | **Private** · [Request access by email](mailto:parkjui92@gmail.com?subject=Access%20request%20for%20the%20policy%20proposal%20workflow) |
+| Write R&D project proposals | **Private** · [Request access by email](mailto:parkjui92@gmail.com?subject=Access%20request%20for%20the%20R%26D%20proposal%20writing%20workflow) |
 
 ## Agent skills
 
