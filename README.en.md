@@ -5,13 +5,6 @@
 **Science and technology policy × AI**<br>
 I evaluate public R&D programs in Korea and study what AI systems miss when reviewing government budgets. I work at Hanyang University’s Science and Technology Policy Institute and Step to Policy.
 
-**Selected research** · [Findings, methods and limitations](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md)
-
-- [What do AI systems miss in a government budget proposal?](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md#ai-and-budget-review)
-- [Do identical performance figures mean two R&D programs achieved the same results?](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md#program-performance)
-- [Did regional R&D spending rise after special zone designation?](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md#regional-rd-spending)
-- [Can a grant number link a paper to a government budget line?](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md#tracing-research-funding)
-
 **Try in your browser** · [Compare budget tables](https://parkjui92.github.io/won-diff/) · [Search Korean Cabinet meetings](https://korea-cabinet-stp.parkjui92.workers.dev/)
 
 **30-second demos** · [Policy reports](https://github.com/parkjui92/policy-research-kit#30초-소개) · [Proofreading](https://github.com/parkjui92/paper-proofread#30초-소개) · [De-identification](https://github.com/parkjui92/deident#30초-소개)

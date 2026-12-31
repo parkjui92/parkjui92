@@ -5,13 +5,6 @@
 **과학기술정책 × AI**<br>
 정부 R&D 사업의 성과를 분석하고, AI가 예산안을 검토할 때 어떤 쟁점을 놓치는지 연구합니다. 연구에 쓰는 도구와 데이터를 공개합니다.
 
-**대표 연구** · [Research summaries in English](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md)
-
-- [AI는 정부 예산안에서 어떤 쟁점을 놓칠까?](https://github.com/parkjui92/policy-benchmark#먼저-읽을-결과)
-- [목표 달성도가 같으면 R&D 사업 성과도 같을까?](https://korea-cabinet-stp.parkjui92.workers.dev/research/#performance)
-- [강소특구 지정 뒤 지역 R&D 집행액이 늘었을까?](https://korea-cabinet-stp.parkjui92.workers.dev/research/#effect)
-- [논문에 적힌 과제번호로 정부 예산까지 추적할 수 있을까?](https://korea-cabinet-stp.parkjui92.workers.dev/research/#funding)
-
 **바로 쓰기**　[예산표 비교](https://parkjui92.github.io/won-diff/) · [국무회의 검색](https://korea-cabinet-stp.parkjui92.workers.dev/)<br>
 **30초 영상**　[보고서](https://github.com/parkjui92/policy-research-kit#30초-소개) · [교정](https://github.com/parkjui92/paper-proofread#30초-소개) · [비식별화](https://github.com/parkjui92/deident#30초-소개)
 
