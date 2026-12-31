@@ -2,9 +2,15 @@
 
 [한국어](https://github.com/parkjui92) · **English**
 
-I study science and technology policy at Hanyang University’s Science and Technology Policy Institute and Step to Policy. I use data and AI to evaluate public R&D programs and study which issues AI systems overlook when reviewing government budgets.
+**Science and technology policy × AI**<br>
+I evaluate public R&D programs in Korea and study what AI systems miss when reviewing government budgets. I work at Hanyang University’s Science and Technology Policy Institute and Step to Policy.
 
-**Research examples** · [Checking performance figures for 10 R&D programs](https://korea-cabinet-stp.parkjui92.workers.dev/research/#performance) · [Evaluating the effects of R&D zone designation](https://korea-cabinet-stp.parkjui92.workers.dev/research/#effect) · [Tracing papers to government grants](https://korea-cabinet-stp.parkjui92.workers.dev/research/#funding)
+**Selected research** · [Findings, methods and limitations](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md)
+
+- [What do AI systems miss in a government budget proposal?](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md#ai-and-budget-review)
+- [Do identical performance figures mean two R&D programs achieved the same results?](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md#program-performance)
+- [Did regional R&D spending rise after special zone designation?](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md#regional-rd-spending)
+- [Can a grant number link a paper to a government budget line?](https://github.com/parkjui92/parkjui92/blob/main/RESEARCH.en.md#tracing-research-funding)
 
 **Try in your browser** · [Compare budget tables](https://parkjui92.github.io/won-diff/) · [Search Korean Cabinet meetings](https://korea-cabinet-stp.parkjui92.workers.dev/)
 
