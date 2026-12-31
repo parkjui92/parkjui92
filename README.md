@@ -2,8 +2,7 @@
 
 **한국어** · [English](https://github.com/parkjui92/parkjui92/blob/main/README.en.md)
 
-**과학기술정책 × AI**<br>
-정부 R&D 사업의 성과를 분석하고, AI가 예산안을 검토할 때 어떤 쟁점을 놓치는지 연구합니다. 연구에 쓰는 도구와 데이터를 공개합니다.
+**과학기술정책 × AI**
 
 **바로 쓰기**　[예산표 비교](https://parkjui92.github.io/won-diff/) · [국무회의 검색](https://korea-cabinet-stp.parkjui92.workers.dev/)<br>
 **30초 영상**　[보고서](https://github.com/parkjui92/policy-research-kit#30초-소개) · [교정](https://github.com/parkjui92/paper-proofread#30초-소개) · [비식별화](https://github.com/parkjui92/deident#30초-소개)
@@ -94,7 +93,7 @@ Claude Code를 다시 열고 원고 한 문단을 붙여 넣은 뒤 “이 문�
 
 [Read the full profile in English](https://github.com/parkjui92/parkjui92/blob/main/README.en.md)
 
-I’m Jui Park. I study **science and technology policy and AI** at Hanyang University’s Science and Technology Policy Institute and Step to Policy. My research focuses on public R&D programs in Korea and what AI systems miss when reviewing government budgets. I share the tools I build for [policy research](https://github.com/parkjui92/policy-research-kit), [academic writing](https://github.com/parkjui92/socsci-paper-kit), [technology assessment](https://github.com/parkjui92/technology-assessment) and [source verification](https://github.com/parkjui92/fact-verify).
+I’m Jui Park. I study **science and technology policy and AI** at Hanyang University’s Science and Technology Policy Institute and Step to Policy. I share the tools I build for [policy research](https://github.com/parkjui92/policy-research-kit), [academic writing](https://github.com/parkjui92/socsci-paper-kit), [technology assessment](https://github.com/parkjui92/technology-assessment) and [source verification](https://github.com/parkjui92/fact-verify).
 
 **연구·협업 문의**　[parkjui92@gmail.com](mailto:parkjui92@gmail.com)<br>
 사용 중 발견한 문제는 각 저장소의 Issues에 남겨 주세요. 데이터 이용 조건은 해당 저장소 안내를 확인해 주세요.

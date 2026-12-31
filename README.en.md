@@ -3,7 +3,7 @@
 [한국어](https://github.com/parkjui92) · **English**
 
 **Science and technology policy × AI**<br>
-I evaluate public R&D programs in Korea and study what AI systems miss when reviewing government budgets. I work at Hanyang University’s Science and Technology Policy Institute and Step to Policy.
+I work at Hanyang University’s Science and Technology Policy Institute and Step to Policy.
 
 **Try in your browser** · [Compare budget tables](https://parkjui92.github.io/won-diff/) · [Search Korean Cabinet meetings](https://korea-cabinet-stp.parkjui92.workers.dev/)
 
