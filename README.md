@@ -1,5 +1,7 @@
 <p><picture><source media="(max-width: 980px)" srcset="assets/identity-compact.png"><img width="100%" src="assets/identity.png" alt="박주이 Jui Park · 한양대학교 과학기술정책연구소 · 정책한걸음"></picture></p>
 
+**한국어** · [English](https://github.com/parkjui92/parkjui92/blob/main/README.en.md)
+
 **데이터와 AI로 과학기술정책을 연구합니다.** 연구에 쓰는 도구와 데이터를 공개합니다.
 
 **연구 사례**　[사업 10개 성과 검산 · 강소특구 효과 분석 · 논문과 과제 추적](https://korea-cabinet-stp.parkjui92.workers.dev/research/)
@@ -21,6 +23,7 @@
 | 사회과학 논문과 심사 답변서 | [socsci-paper-kit](https://github.com/parkjui92/socsci-paper-kit) |
 | 기술영향평가와 정책 대안 비교 | [technology-assessment](https://github.com/parkjui92/technology-assessment) |
 | 예산안·결산 검산과 누락 쟁점 검토 | [budget-review-open](https://github.com/parkjui92/budget-review-open) |
+| 정책연구 제안서 작성 | **비공개** · [이메일로 사용 요청](mailto:parkjui92@gmail.com?subject=%EC%A0%9C%EC%95%88%EC%84%9C%20%EC%9E%91%EC%84%B1%20%ED%95%98%EB%84%A4%EC%8A%A4%20%EC%82%AC%EC%9A%A9%20%EC%9A%94%EC%B2%AD) |
 
 ## 에이전트 스킬
 
@@ -89,6 +92,8 @@ Claude Code를 다시 열고 원고 한 문단을 붙여 넣은 뒤 “이 문�
 </details>
 
 ## English
+
+[Read the full profile in English](https://github.com/parkjui92/parkjui92/blob/main/README.en.md)
 
 I’m Jui Park. I study science and technology policy at Hanyang University’s Science and Technology Policy Institute and Step to Policy. I share the tools I build for [policy research](https://github.com/parkjui92/policy-research-kit), [academic writing](https://github.com/parkjui92/socsci-paper-kit), [technology assessment](https://github.com/parkjui92/technology-assessment) and [source verification](https://github.com/parkjui92/fact-verify).
 
